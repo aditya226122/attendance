@@ -1,0 +1,5 @@
+flask
+gunicorn
+opencv-python-headless
+numpy
+face-recognition==1.3.0
